@@ -1,0 +1,183 @@
+Loaded 0 record(s).
+
+===== Student Record Management System v3 =====
+1. Add student            6. Class summary / ranking
+2. Search student         7. Generate report card
+3. Update student         8. Save data
+4. Delete student         9. Reload data from file
+5. List all students      0. Exit
+
+Choice: Roll number: Name: Department:   Marks in Maths (0-100):   Marks in Physics (0-100):   Marks in Chemistry (0-100):   Marks in English (0-100):   Marks in Computer Science (0-100): Classes attended: Total classes: Added Asha Rao (roll 101).
+
+===== Student Record Management System v3 =====
+1. Add student            6. Class summary / ranking
+2. Search student         7. Generate report card
+3. Update student         8. Save data
+4. Delete student         9. Reload data from file
+5. List all students      0. Exit
+
+Choice: Roll number: Name: Department:   Marks in Maths (0-100):   Marks in Physics (0-100):   Marks in Chemistry (0-100):   Marks in English (0-100):   Marks in Computer Science (0-100): Classes attended: Total classes: Added Bo Lin (roll 102).
+
+===== Student Record Management System v3 =====
+1. Add student            6. Class summary / ranking
+2. Search student         7. Generate report card
+3. Update student         8. Save data
+4. Delete student         9. Reload data from file
+5. List all students      0. Exit
+
+Choice: Roll number: Name: Department:   Marks in Maths (0-100):   Marks in Physics (0-100):   Marks in Chemistry (0-100):   Marks in English (0-100):   Marks in Computer Science (0-100): Classes attended: Total classes: Added Chitra Nair (roll 103).
+
+===== Student Record Management System v3 =====
+1. Add student            6. Class summary / ranking
+2. Search student         7. Generate report card
+3. Update student         8. Save data
+4. Delete student         9. Reload data from file
+5. List all students      0. Exit
+
+Choice: Roll number: Name: Department:   Marks in Maths (0-100):   Marks in Physics (0-100):   Marks in Chemistry (0-100):   Marks in English (0-100):   Marks in Computer Science (0-100): Classes attended: Total classes: Error: Roll number 101 already exists
+
+===== Student Record Management System v3 =====
+1. Add student            6. Class summary / ranking
+2. Search student         7. Generate report card
+3. Update student         8. Save data
+4. Delete student         9. Reload data from file
+5. List all students      0. Exit
+
+Choice: Roll number: Name: Department:   Marks in Maths (0-100):   Marks in Physics (0-100):   Marks in Chemistry (0-100):   Marks in English (0-100):   Marks in Computer Science (0-100): Classes attended: Total classes: Error: Marks must be between 0 and 100, got '105'
+
+===== Student Record Management System v3 =====
+1. Add student            6. Class summary / ranking
+2. Search student         7. Generate report card
+3. Update student         8. Save data
+4. Delete student         9. Reload data from file
+5. List all students      0. Exit
+
+Choice: Error: Invalid choice 'abc'. Choose one of: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9
+
+===== Student Record Management System v3 =====
+1. Add student            6. Class summary / ranking
+2. Search student         7. Generate report card
+3. Update student         8. Save data
+4. Delete student         9. Reload data from file
+5. List all students      0. Exit
+
+Choice: Error: Invalid choice '42'. Choose one of: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9
+
+===== Student Record Management System v3 =====
+1. Add student            6. Class summary / ranking
+2. Search student         7. Generate report card
+3. Update student         8. Save data
+4. Delete student         9. Reload data from file
+5. List all students      0. Exit
+
+Choice: Search by (r)oll number or (n)ame? Roll number: Error: No student with roll number 999
+
+===== Student Record Management System v3 =====
+1. Add student            6. Class summary / ranking
+2. Search student         7. Generate report card
+3. Update student         8. Save data
+4. Delete student         9. Reload data from file
+5. List all students      0. Exit
+
+Choice: Search by (r)oll number or (n)ame? Name contains: 103: Chitra Nair
+
+===== Student Record Management System v3 =====
+1. Add student            6. Class summary / ranking
+2. Search student         7. Generate report card
+3. Update student         8. Save data
+4. Delete student         9. Reload data from file
+5. List all students      0. Exit
+
+Choice: Roll number to update: New name (blank = keep): New department (blank = keep): New Maths marks (blank = keep): New Physics marks (blank = keep): New Chemistry marks (blank = keep): New English marks (blank = keep): New Computer Science marks (blank = keep): Record updated and saved.
+
+===== Student Record Management System v3 =====
+1. Add student            6. Class summary / ranking
+2. Search student         7. Generate report card
+3. Update student         8. Save data
+4. Delete student         9. Reload data from file
+5. List all students      0. Exit
+
+Choice:   1. 101   Asha Rao             86.60  A
+  2. 102   Bo Lin               63.60  C
+  3. 103   Chitra Nair          93.00  A+
+
+===== Student Record Management System v3 =====
+1. Add student            6. Class summary / ranking
+2. Search student         7. Generate report card
+3. Update student         8. Save data
+4. Delete student         9. Reload data from file
+5. List all students      0. Exit
+
+Choice: Students: 3  Class average: 81.07
+Topper: Chitra Nair (93.0)   Lowest: Bo Lin (63.6)
+  1. Chitra Nair
+  2. Asha Rao
+  3. Bo Lin
+
+===== Student Record Management System v3 =====
+1. Add student            6. Class summary / ranking
+2. Search student         7. Generate report card
+3. Update student         8. Save data
+4. Delete student         9. Reload data from file
+5. List all students      0. Exit
+
+Choice: Roll number: ============================================
+            STUDENT REPORT CARD
+============================================
+Roll No    : 103
+Name       : Chitra Nair
+Department : CSE
+--------------------------------------------
+No. Subject                  Marks
+--------------------------------------------
+1   Maths                     95.0
+2   Physics                   91.0
+3   Chemistry                 89.0
+4   English                   97.0
+5   Computer Science          93.0
+--------------------------------------------
+Highest    : 97.0
+Lowest     : 89.0
+Average    : 93.00
+Grade      : A+
+Attendance : 98.00% (49/50)
+Result     : PASS
+============================================
+Saved to unit3_modular/reports/report_103.txt
+
+===== Student Record Management System v3 =====
+1. Add student            6. Class summary / ranking
+2. Search student         7. Generate report card
+3. Update student         8. Save data
+4. Delete student         9. Reload data from file
+5. List all students      0. Exit
+
+Choice: Roll number to delete: Deleted Bo Lin.
+
+===== Student Record Management System v3 =====
+1. Add student            6. Class summary / ranking
+2. Search student         7. Generate report card
+3. Update student         8. Save data
+4. Delete student         9. Reload data from file
+5. List all students      0. Exit
+
+Choice:   1. 101   Asha Rao             86.60  A
+  2. 103   Chitra Nair          93.00  A+
+
+===== Student Record Management System v3 =====
+1. Add student            6. Class summary / ranking
+2. Search student         7. Generate report card
+3. Update student         8. Save data
+4. Delete student         9. Reload data from file
+5. List all students      0. Exit
+
+Choice: Saved 2 record(s).
+
+===== Student Record Management System v3 =====
+1. Add student            6. Class summary / ranking
+2. Search student         7. Generate report card
+3. Update student         8. Save data
+4. Delete student         9. Reload data from file
+5. List all students      0. Exit
+
+Choice: Data saved. Goodbye!
